@@ -128,8 +128,8 @@ export class Archipelago { // make the game run faster so others don't need to w
   }
 
   static get realityShards() {
-    if (player.archipelago.isArch) return 10 ** Archipelago.Boosts.Shards;
-    return 1000;
+    if (player.archipelago.isArch) return 2 ** Archipelago.Boosts.Shards;
+    return 100;
   }
 
   static get Items() {
@@ -234,10 +234,10 @@ export class Archipelago { // make the game run faster so others don't need to w
         case 11:
           Archipelago.Boosts.DMD += 1;
           break;
-        case 11:
+        case 12:
           Archipelago.Boosts.Rem += 1;
           break;
-        case 12:
+        case 13:
           Archipelago.Boosts.Shards += 1;
           break;
         case 15: // ten minutes of ^ 0.7 ADs

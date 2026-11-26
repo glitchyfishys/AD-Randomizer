@@ -112,7 +112,8 @@ class AntimatterDimensionsRandomizerWorld(World):
                 state.has("Achievement Reward 61", player))
         BREAK_region.connect(REPLICANTI_region, "Break-Replicanti",
             lambda state: state.has("Infinity Dimension Power", player, 3) and
-                state.has("Achievement Reward 75", player))
+                state.has("Achievement Reward 75", player) and
+                state.has("Achievement Reward 78", player))
         REPLICANTI_region.connect(ETR_UPPER_region, "Replicanti-EtrUpper",
             lambda state: state.has("Replicanti Speed", player, 3) and
                 state.has("Achievement Reward 88", player) and
